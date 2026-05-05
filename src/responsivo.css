@@ -14,6 +14,10 @@
   font-size: 0.95rem;
 }
 
+.card img{
+  height: 200px;
+}
+
 /* FOTO RESPONSIVA */
 .foto-perfil {
   width: 140px;
@@ -29,6 +33,10 @@
    TABLET (>= 576px)
 ========================= */
 @media (min-width: 576px) {
+
+  .card img{
+    height: 220px;
+  }
 
   .hero h1 {
     font-size: 2.2rem;
@@ -53,8 +61,13 @@
 ========================= */
 @media (min-width: 768px) {
 
+  .card img{
+    height: 240px;
+  }
+
   .hero {
-    padding: 100px 20px;
+    text-align: center;
+    padding: 20px;
   }
 
   .hero h1 {
@@ -66,7 +79,7 @@
   }
 
   .foto-perfil {
-    width: 280px;
+    width: 200px;
     height: 320px;
   }
 
@@ -74,12 +87,21 @@
     grid-template-columns: repeat(2, 1fr);
     gap: 25px;
   }
+  
+  .card img {
+    height: 180px;
+  }
+
 }
 
 /* =========================
    DESKTOP (>= 992px)
 ========================= */
 @media (min-width: 992px) {
+
+  .card img{
+    height: 260px;
+  }
 
   .hero h1 {
     font-size: 3rem;
@@ -106,6 +128,10 @@
    TELAS GRANDES (>= 1200px)
 ========================= */
 @media (min-width: 1200px) {
+
+  .card img{
+    height: 280px;
+  }
 
   .hero {
     max-width: 1000px;

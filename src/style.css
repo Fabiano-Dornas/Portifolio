@@ -1,10 +1,13 @@
 
+/* BODY */
 body {
   background: #0f172a;
   color: #fff;
   line-height: 1.6;
+  font-family: 'Segoe UI', sans-serif;
 }
 
+/* HERO */
 .hero {
   text-align: center;
   padding: 80px 20px;
@@ -13,7 +16,6 @@ body {
 .hero h1 {
   font-size: 2.5rem;
 }
-
 
 .hero h2 {
   color: #38bdf8;
@@ -25,94 +27,138 @@ body {
   margin: 0 auto 20px;
 }
 
+/* FOTO PERFIL */
+.foto-perfil {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 20px 0;
+}
+
+/* BOTÕES */
 .buttons a {
   text-decoration: none;
-  color: #fff;
+  color: #000;
   background: #38bdf8;
   padding: 10px 20px;
   margin: 5px;
   display: inline-block;
-  border-radius: 5px;
+  border-radius: 8px;
+  font-weight: bold;
   transition: 0.3s;
 }
 
 .buttons a:hover {
   background: #0ea5e9;
+  transform: scale(1.05);
 }
 
+/* SECTIONS */
 section {
-  padding: 20px 20px;
+  padding: 40px 20px;
   text-align: center;
 }
 
-.projetos .grid {
+/* GRID */
+.grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
   margin-top: 30px;
 }
 
-.dragao{
-  width: 100%;
-  height: auto;
-  border-radius: 10px;
-}
-
-.sintaxewear{
-  width: 100%;
-  height: auto;
-  border-radius: 10px;
-}
-
-.ecommerce{
-  width: 100%;
-  height: auto;
-  border-radius: 10px;
-}
-
+/* CARD */
 .card {
-   display: flex;
+  display: flex;
   flex-direction: column;
   justify-content: space-between;
   background: #1e293b;
   padding: 20px;
-  border-radius: 10px;
+  border-radius: 15px;
   transition: 0.3s;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
 }
 
 .card:hover {
-  transform: translateY(-5px);
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.5);
 }
 
+/* IMAGENS DOS CARDS */
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+/* TÍTULO CARD */
 .card h3 {
   margin-bottom: 10px;
 }
 
-.card ul {
-  list-style: none;
-  margin: 10px 0;
+/* TEXTO CARD */
+.card p {
+  font-size: 0.95rem;
+  margin-bottom: 15px;
 }
 
-.card a {
+/* TECNOLOGIAS */
+.techs {
+  margin-bottom: 15px;
+}
+
+.techs span {
+  background: #0ea5e9;
+  color: #000;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 0.8rem;
+  margin: 3px;
   display: inline-block;
-  margin: 5px;
-  text-decoration: none;
-  color: #38bdf8;
 }
 
+/* LINKS DOS CARDS */
+.links a {
+  display: inline-block;
+  padding: 8px 12px;
+  border-radius: 6px;
+  background: #38bdf8;
+  color: #000;
+  font-weight: bold;
+  text-decoration: none;
+  margin: 5px;
+  transition: 0.3s;
+}
+
+.links a:hover {
+  background: #0ea5e9;
+  transform: scale(1.05);
+}
+
+/* TECNOLOGIAS SECTION */
 .tecnologias p {
   margin: 10px 0;
 }
 
+/* SOBRE */
 .sobre {
-    max-width: 600px;
-    margin: 0 auto;
-    font-size: 20px;
-
+  max-width: 600px;
+  margin: 0 auto;
+  font-size: 18px;
 }
 
+/* CONTATO */
+.contato p {
+  margin: 8px 0;
+}
+
+/* FOOTER */
 footer {
   text-align: center;
   padding: 20px;
   background: #020617;
+  margin-top: 40px;
 }
