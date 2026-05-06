@@ -14,19 +14,34 @@
   font-size: 0.95rem;
 }
 
-.card img{
-  height: 200px;
-}
+
 
 /* FOTO RESPONSIVA */
 .foto-perfil {
-  width: 140px;
+  width: 180px;
   height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 20px 0;
+  border: 3px solid #38bdf8;
+  box-shadow: 0 0 25px rgba(56,189,248,0.5);
+  transition: 0.3s;
 }
+
+.foto-perfil:hover {
+  transform: scale(1.05);
+}
+
+
 
 /* GRID MOBILE */
 .projetos .grid {
-  grid-template-columns: 1fr;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+/* IMAGENS */
+.card img {
+  height: 200px;
 }
 
 /* =========================
@@ -39,7 +54,7 @@
   }
 
   .hero h1 {
-    font-size: 2.2rem;
+    font-size: 2.3rem;
   }
 
   .hero h2 {
@@ -47,8 +62,8 @@
   }
 
   .foto-perfil {
-    width: 260px;
-    height: 300px;
+    width: 220px;
+    height: 220px;
   }
 
   .projetos .grid {
@@ -67,7 +82,7 @@
 
   .hero {
     text-align: center;
-    padding: 20px;
+    padding: 80px 20px;
   }
 
   .hero h1 {
@@ -79,8 +94,8 @@
   }
 
   .foto-perfil {
-    width: 200px;
-    height: 320px;
+    width: 260px;
+    height: 260px;
   }
 
   .projetos .grid {
@@ -89,7 +104,7 @@
   }
   
   .card img {
-    height: 180px;
+    height: 200px;
   }
 
 }
@@ -115,6 +130,11 @@
     font-size: 1.1rem;
   }
 
+  .foto-perfil {
+    width: 300px;
+    height: 300px;
+  }
+
   .projetos .grid {
     grid-template-columns: repeat(3, 1fr);
   }
@@ -136,6 +156,11 @@
   .hero {
     max-width: 1000px;
     margin: auto;
+  }
+
+  .foto-perfil {
+    width: 350px;
+    height: 350px;
   }
 
   section {
